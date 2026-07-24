@@ -1,0 +1,85 @@
+[
+  {
+    "timestamp": "2026-07-24 23:04:17",
+    "category": "Manager_Escalation",
+    "trigger_message": "i wanna speak to your manager",
+    "recent_history": []
+  },
+  {
+    "timestamp": "2026-07-24 23:04:40",
+    "category": "Manager_Escalation",
+    "trigger_message": "I want to speak to the manager right now!",
+    "recent_history": [
+      {
+        "content": "i wanna speak to your manager",
+        "role": "user"
+      },
+      {
+        "content": "I'm so sorry to hear that you're not satisfied with your experience at Aurora Cafe. \nI can imagine how frustrating that must be for you.\n\nI regret that we've fallen short of your expectations, and I want to make it right.\nI have flagged this ticket for our Store Manager, who will assist you immediately.",
+        "role": "assistant"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-07-24 23:09:01",
+    "category": "Manager_Escalation",
+    "trigger_message": "i wamt to speak to the manager right now",
+    "recent_history": []
+  },
+  {
+    "timestamp": "2026-07-24 23:09:29",
+    "category": "Complaint_Refund",
+    "trigger_message": "i ordered coffee and it was rotton",
+    "recent_history": []
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-07-25 01:04:38",
+    "category": "Manager_Escalation",
+    "status": "Pending",
+    "trigger_message": "I spilled hot coffee on my lap inside the shop and I need immediate help!",
+    "recent_history": [
+      {
+        "content": "\ud83d\udccd What are your location & opening hours?",
+        "role": "user"
+      },
+      {
+        "content": "CAFE LOCATION\nOur cafe is located at:\n123 Main Street, City Center\n\n \nOPENING HOURS\nWe are open from:\n9:00 AM \u2013 10:00 PM\n\nYou can visit us anytime during these hours to enjoy our delicious food and beverages.",
+        "role": "assistant"
+      },
+      {
+        "content": "are you open on weekdays or weekends?>",
+        "role": "user"
+      },
+      {
+        "content": "OPENING DAYS\nWe are open 7 days a week, including:\nWeekdays (Monday to Friday)\nWeekends (Saturday and Sunday)\n\n \nHOURS REMAIN THE SAME\nOur opening hours remain the same on all days: 9:00 AM \u2013 10:00 PM.",
+        "role": "assistant"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-07-25 01:05:00",
+    "category": "Manager_Escalation",
+    "status": "Pending",
+    "trigger_message": "\u26a0\ufe0f I want to talk to a manager immediately.",
+    "recent_history": [
+      {
+        "content": "are you open on weekdays or weekends?>",
+        "role": "user"
+      },
+      {
+        "content": "OPENING DAYS\nWe are open 7 days a week, including:\nWeekdays (Monday to Friday)\nWeekends (Saturday and Sunday)\n\n \nHOURS REMAIN THE SAME\nOur opening hours remain the same on all days: 9:00 AM \u2013 10:00 PM.",
+        "role": "assistant"
+      },
+      {
+        "content": "I spilled hot coffee on my lap inside the shop and I need immediate help!",
+        "role": "user"
+      },
+      {
+        "content": "OH NO, I AM SO SORRY TO HEAR THAT\nPlease don't worry, we're here to help you.\n\n \nIMMEDIATE ASSISTANCE\nI have flagged this incident for our Store Manager, who will assist you immediately.\nThey will provide you with the necessary help and support to ensure your comfort and safety.\n\n \nPLEASE WAIT FOR A MOMENT\nOur Store Manager will be with you shortly to assess the situation and provide the required assistance.",
+        "role": "assistant"
+      }
+    ]
+  }
+]

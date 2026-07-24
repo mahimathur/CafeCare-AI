@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aurora Cafe | Aura AI</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="aurora"></div>
+
+<div class="chat-container">
+
+    <div class="header">
+
+        <div class="logo">
+            🌌
+        </div>
+
+        <div>
+            <h1>Aurora Cafe</h1>
+            <p>Powered by Aura AI</p>
+        </div>
+
+    </div>
+
+    <!-- ESCALATION ALERT BANNER (Reveals dynamically on manager escalation) -->
+    <div id="escalation-banner" style="display: none; background-color: #fee2e2; color: #991b1b; border: 1px solid #f87171; padding: 10px 14px; border-radius: 10px; margin: 12px 16px 0 16px; font-weight: 500; font-size: 13px; text-align: center; line-height: 1.4;">
+        ⚠️ <strong>Manager Alerted:</strong> Your conversation has been flagged for high-priority support.
+    </div>
+
+    <div id="chat-box">
+
+        <div class="bot-message">
+
+            <div class="avatar">🤖</div>
+
+            <div class="message">
+
+                <strong>Aura</strong>
+
+                <p>
+                Welcome to <b>Aurora Cafe</b> ✨<br><br>
+
+                I'm Aura, your personal AI cafe assistant.<br><br>
+
+                Ask me about our menu, recommendations, timings, offers or your current order.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="typing">
+        Aura is typing...
+    </div>
+
+    <!-- QUICK REPLY ACTION CHIPS -->
+    <div class="quick-chips" id="quick-chips">
+        <button class="chip-btn" onclick="sendQuickReply('☕ View Cafe Menu')">☕ View Menu</button>
+        <button class="chip-btn" onclick="sendQuickReply('🛒 Show my current order')">🛒 Show Cart</button>
+        <button class="chip-btn" onclick="sendQuickReply('📍 What are your location & opening hours?')">📍 Location & Hours</button>
+        <button class="chip-btn" onclick="sendQuickReply('⚠️ I want to talk to a manager immediately.')">⚠️ Talk to Manager</button>
+        <button class="chip-btn" onclick="sendQuickReply('🧹 Clear my order')">🧹 Clear Cart</button>
+    </div>
+
+    <div class="input-area">
+
+        <button id="mic-btn" title="Click to speak" class="icon-btn">🎙️</button>
+
+        <input
+            id="user-input"
+            type="text"
+            placeholder="Message Aura..."
+        >
+
+        <button id="send-btn">➜</button>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
